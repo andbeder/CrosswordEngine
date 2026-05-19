@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+dist/
+.vite/
+frontend/tsconfig.tsbuildinfo
+# tsc -b currently emits compiled siblings into src/; source-of-truth is .ts/.tsx
+frontend/src/**/*.js
+frontend/vite.config.js
+
+# Local Claude config
+.claude/settings.local.json
+
+# Generated data / runtime
+backend/data/dictionary.sqlite
+backend/puzzles.sqlite
+*.log
+
+# Env / secrets
+.env
+.env.local
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
